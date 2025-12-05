@@ -52,9 +52,9 @@ Each problem is organized in its own file with:
 
 ✅ **Python (Basic) Certificate** - Successfully obtained!
 
-![Certificate](certificate/python_basic%20certificate.pdf)
+📄 **[View Certificate PDF](certificate/python_basic%20certificate.pdf)**
 
-View the certificate in the [`certificate/`](certificate/) folder.
+*Note: Click the link above to download and view the certificate.*
 
 ## 📝 Notes
 
